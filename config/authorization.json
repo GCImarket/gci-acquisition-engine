@@ -1,0 +1,15 @@
+{
+  "_comment": "Live outreach stays OFF until every field below is completed by the owner AND the LIVE_OUTREACH environment variable is set to 'true'. The compliance gate checks this file before every send. See docs/GO_LIVE.md.",
+  "live_outreach_authorized": false,
+  "authorized_by": "",
+  "authorized_on": "",
+  "sending_mailbox": "",
+  "sending_domain": "",
+  "dns_spf_verified": false,
+  "dns_dkim_verified": false,
+  "dns_dmarc_verified": false,
+  "postal_address_confirmed": false,
+  "templates_approved": false,
+  "divisions_authorized": [],
+  "notes": ""
+}

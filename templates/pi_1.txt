@@ -1,0 +1,11 @@
+Subject: Personal injury cases at {company}
+
+Hi {first_name},
+
+I work with chiropractors who want to build an ethical, well-documented personal injury practice. PI Practice Engine is our training program for doing exactly that.
+
+If personal injury care is part of {company}'s plans, the program is outlined here: {sales_link}
+
+Happy to answer questions by reply.
+
+{sender_name}

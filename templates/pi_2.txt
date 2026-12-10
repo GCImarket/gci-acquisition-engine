@@ -1,0 +1,9 @@
+Subject: PI Practice Engine for {company}
+
+Hi {first_name},
+
+Following up on my earlier note. PI Practice Engine is built for clinic owners who want personal injury cases to be a steady, compliant part of the practice rather than an occasional referral.
+
+The full outline is here: {sales_link}
+
+{sender_name}

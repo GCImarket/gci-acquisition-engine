@@ -1,0 +1,9 @@
+Subject: Try PI Practice Engine AI for 7 days
+
+Hi {first_name},
+
+Because you've shown interest in PI Practice Engine, you can now evaluate PI Practice Engine AI, our software for running a personal injury practice. The 7-day evaluation uses test data only, needs no credit card, and should never include patient information.
+
+Start here: {sales_link}
+
+{sender_name}

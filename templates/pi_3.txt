@@ -1,0 +1,7 @@
+Subject: Closing the loop
+
+Hi {first_name},
+
+I won't follow up again. If building a personal injury practice at {company} becomes a priority, PI Practice Engine is here: {sales_link}
+
+{sender_name}

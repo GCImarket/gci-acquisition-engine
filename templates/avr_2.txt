@@ -1,0 +1,11 @@
+Subject: {company}: what the AI visibility check found
+
+Hi {first_name},
+
+Following up on my note about {company}'s website. The main item from the public check was that {finding_1}.
+
+When AI assistants can't read a business clearly, they tend to recommend competitors they understand better. The AI Visibility Review and Action Plan ($297) shows you exactly what to change and in what order.
+
+Here's how it works: {sales_link}
+
+{sender_name}

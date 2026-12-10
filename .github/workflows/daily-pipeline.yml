@@ -1,0 +1,67 @@
+name: Daily pipeline
+# 05:17 Pacific: ingest events, pull contacts, verify, segment, site checks, build the approval batch and email it to the owner.
+on:
+  schedule:
+    - cron: "17 13 * * *"
+  workflow_dispatch:
+concurrency:
+  group: gci-data-repo
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    if: ${{ vars.GCI_DATA_REPO != '' }}
+    env:
+      GCI_SIGNING_SECRET: ${{ secrets.GCI_SIGNING_SECRET }}
+      APOLLO_API_KEY: ${{ secrets.APOLLO_API_KEY }}
+      SYSTEME_API_KEY: ${{ secrets.SYSTEME_API_KEY }}
+      SMTP_HOST: ${{ secrets.SMTP_HOST }}
+      SMTP_PORT: ${{ secrets.SMTP_PORT }}
+      SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+      SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+      IMAP_HOST: ${{ secrets.IMAP_HOST }}
+      IMAP_PORT: ${{ secrets.IMAP_PORT }}
+      IMAP_USERNAME: ${{ secrets.IMAP_USERNAME }}
+      IMAP_PASSWORD: ${{ secrets.IMAP_PASSWORD }}
+      LIVE_OUTREACH: ${{ vars.LIVE_OUTREACH }}
+      GCI_SENDER_NAME: ${{ vars.GCI_SENDER_NAME }}
+      GCI_SENDER_EMAIL: ${{ vars.GCI_SENDER_EMAIL }}
+      GCI_REPLY_TO: ${{ vars.GCI_REPLY_TO }}
+      GCI_OWNER_EMAIL: ${{ vars.GCI_OWNER_EMAIL }}
+      GCI_POSTAL_ADDRESS: ${{ vars.GCI_POSTAL_ADDRESS }}
+      GCI_PUBLIC_BASE_URL: ${{ vars.GCI_PUBLIC_BASE_URL }}
+      GCI_SALES_URL_AVR: ${{ vars.GCI_SALES_URL_AVR }}
+      GCI_SALES_URL_GBLC: ${{ vars.GCI_SALES_URL_GBLC }}
+      GCI_SALES_URL_PI: ${{ vars.GCI_SALES_URL_PI }}
+      GCI_SALES_URL_RSA: ${{ vars.GCI_SALES_URL_RSA }}
+      GCI_SALES_URL_PIAI: ${{ vars.GCI_SALES_URL_PIAI }}
+      GCI_SALES_URL_PROMO: ${{ vars.GCI_SALES_URL_PROMO }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check out the private data repository
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.GCI_DATA_REPO }}
+          token: ${{ secrets.GH_DATA_TOKEN }}
+          path: data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Safety tests
+        run: python -m unittest discover -s tests -t .
+      - name: Run the daily pipeline
+        run: python -m gci_engine --data data daily
+      - name: Save data back to the private repository
+        if: always()
+        run: |
+          cd data
+          git config user.name "gci-acquisition-engine"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "daily pipeline: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

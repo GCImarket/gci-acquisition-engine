@@ -1,0 +1,7 @@
+Subject: Promotional products from GCI Marketing Group
+
+Hi {first_name},
+
+As a GCI Marketing Group customer, you can now order promotional products through us. The catalog is here: {sales_link}
+
+{sender_name}

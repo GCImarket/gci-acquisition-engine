@@ -1,0 +1,16 @@
+Subject: A quick AI visibility note for {company}
+
+Hi {first_name},
+
+I ran a quick check of {company}'s public website to see how easily AI assistants such as ChatGPT and Google's AI answers can read and describe your business. Two things stood out:
+
+- {finding_1}
+- {finding_2?}
+
+Both are usually straightforward to fix. Our AI Visibility Review and Action Plan ($297) looks at how {company} shows up in AI assistants and search, then gives you a prioritized, step-by-step plan to improve it.
+
+The details are here: {sales_link}
+
+If it's useful, just reply with any questions.
+
+{sender_name}

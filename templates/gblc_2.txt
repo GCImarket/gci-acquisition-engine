@@ -1,0 +1,9 @@
+Subject: Planning February at {company}
+
+Hi {first_name},
+
+A short follow-up on the Global Black Legacy Collection. The ten documentaries move from the earliest pioneers to present-day innovators around the world, so a library or classroom can schedule one per week through February.
+
+Details and options: {sales_link}
+
+{sender_name}

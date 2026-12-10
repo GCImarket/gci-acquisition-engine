@@ -1,0 +1,7 @@
+Subject: Your PI Practice Engine AI evaluation
+
+Hi {first_name},
+
+A reminder that the 7-day PI Practice Engine AI evaluation is available whenever you're ready: {sales_link}
+
+{sender_name}

@@ -1,0 +1,35 @@
+{
+  "_comment": "Non-secret settings. Secrets (API keys, passwords, tokens) come only from environment variables; see docs/SETUP.md.",
+  "company_name": "GCI Marketing Group™",
+  "sender_name": "",
+  "sender_email": "",
+  "reply_to": "",
+  "owner_email": "",
+  "postal_address": "",
+  "public_base_url": "",
+  "timezone": "America/Los_Angeles",
+  "cold_outreach_countries": ["US", "USA", "United States", "United States of America"],
+  "sending": {
+    "ramp_per_day": [20, 30, 40, 50],
+    "ramp_week_length_days": 7,
+    "max_per_day": 50,
+    "min_business_days_between_steps": 3,
+    "retire_months_after_sequence": 12,
+    "max_steps": 3,
+    "max_bounce_rate_7d": 0.05,
+    "max_complaint_rate_7d": 0.001,
+    "min_sends_for_rate_checks": 20
+  },
+  "batch": {
+    "max_new_prospects_per_batch": 25,
+    "max_age_days_for_approval": 5
+  },
+  "sitecheck": {
+    "timeout_seconds": 10,
+    "user_agent": "GCI-AI-Visibility-Check/1.0"
+  },
+  "apollo": {
+    "saved_searches": {}
+  },
+  "data_repo": "GCImarket/gci-customer-acquisition-engine"
+}

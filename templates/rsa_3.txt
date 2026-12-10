@@ -1,0 +1,7 @@
+Subject: Last note from me
+
+Hi {first_name},
+
+I'll stop here. If training for {company}'s agents comes up later, Realtor Success Academy is here: {sales_link}
+
+{sender_name}

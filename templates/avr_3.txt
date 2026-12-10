@@ -1,0 +1,8 @@
+Subject: Closing the loop on {company}'s AI visibility
+
+Hi {first_name},
+
+I won't keep emailing. If improving how {company} appears in AI assistants becomes a priority, the AI Visibility Review and Action Plan is here whenever you're ready: {sales_link}
+
+Thanks for your time,
+{sender_name}

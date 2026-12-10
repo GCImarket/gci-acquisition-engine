@@ -1,0 +1,9 @@
+Subject: Realtor Success Academy for your agents
+
+Hi {first_name},
+
+A quick follow-up. Realtor Success Academy focuses on the conversations and habits that keep agents in the business: client communication, follow-up and steady, referral-driven growth.
+
+Program details: {sales_link}
+
+{sender_name}

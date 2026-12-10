@@ -1,0 +1,9 @@
+Subject: Training for newer agents at {company}
+
+Hi {first_name},
+
+Realtor Success Academy is a relationship-first training program for real estate agents: how to market without being pushy, handle client conversations, and build business that lasts.
+
+Brokers and team leaders use it to give newer agents a consistent foundation without building a curriculum themselves. If that's useful for {company}, the program is here: {sales_link}
+
+{sender_name}

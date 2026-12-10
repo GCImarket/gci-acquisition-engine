@@ -1,0 +1,113 @@
+{
+  "_comment": "Six GCI Marketing Group divisions. 'enabled' controls whether the pipeline builds outreach for a division. Sales URLs marked TODO must be filled before go-live; the compliance gate refuses to send a message whose link is missing.",
+  "divisions": {
+    "avr": {
+      "name": "AI Visibility Review and Action Plan™",
+      "price": "$297",
+      "priority": 1,
+      "enabled": true,
+      "outreach_mode": "cold_b2b",
+      "sales_url": "TODO_SET_SALES_URL_AVR",
+      "requires_site_findings": true,
+      "match": {
+        "industries": ["chiropract", "real estate", "law", "legal", "dental", "dentist", "medical", "clinic", "contractor", "construction", "plumb", "hvac", "roof", "landscap", "accounting", "insurance", "salon", "spa", "fitness", "restaurant", "veterinar", "home services"],
+        "titles": ["owner", "founder", "president", "ceo", "principal", "managing partner", "director", "practice manager", "office manager", "marketing manager"]
+      },
+      "sequence": [
+        {"step": 1, "delay_business_days": 0, "template": "avr_1"},
+        {"step": 2, "delay_business_days": 3, "template": "avr_2"},
+        {"step": 3, "delay_business_days": 4, "template": "avr_3"}
+      ],
+      "utm_campaign": "avr-local"
+    },
+    "gblc": {
+      "name": "The Global Black Legacy Collection™",
+      "price": "Books on Payhip; documentary price set by owner",
+      "priority": 2,
+      "enabled": true,
+      "outreach_mode": "cold_b2b",
+      "sales_url": "TODO_SET_SALES_URL_GBLC",
+      "requires_site_findings": false,
+      "match": {
+        "industries": ["primary/secondary education", "education management", "library", "libraries", "higher education", "museum", "religious institutions", "church", "nonprofit"],
+        "titles": ["librarian", "media specialist", "library director", "social studies", "history", "curriculum", "department chair", "programming", "education director", "christian education", "pastor", "curator", "principal"]
+      },
+      "sequence": [
+        {"step": 1, "delay_business_days": 0, "template": "gblc_1"},
+        {"step": 2, "delay_business_days": 4, "template": "gblc_2"},
+        {"step": 3, "delay_business_days": 5, "template": "gblc_3"}
+      ],
+      "utm_campaign": "gblc-bhm2027",
+      "campaign_window": {"start": "2026-12-14", "end": "2027-02-15"}
+    },
+    "pi": {
+      "name": "PI Practice Engine™",
+      "price": "$1,297",
+      "priority": 3,
+      "enabled": true,
+      "outreach_mode": "cold_b2b",
+      "sales_url": "TODO_SET_SALES_URL_PI",
+      "requires_site_findings": false,
+      "match": {
+        "industries": ["chiropract"],
+        "titles": ["owner", "founder", "chiropractor", "doctor of chiropractic", "clinic director", "president", "dc"]
+      },
+      "sequence": [
+        {"step": 1, "delay_business_days": 0, "template": "pi_1"},
+        {"step": 2, "delay_business_days": 4, "template": "pi_2"},
+        {"step": 3, "delay_business_days": 5, "template": "pi_3"}
+      ],
+      "utm_campaign": "pi-engine"
+    },
+    "rsa": {
+      "name": "Realtor Success Academy™",
+      "price": "$697",
+      "priority": 4,
+      "enabled": true,
+      "outreach_mode": "cold_b2b",
+      "sales_url": "TODO_SET_SALES_URL_RSA",
+      "requires_site_findings": false,
+      "match": {
+        "industries": ["real estate"],
+        "titles": ["broker", "managing broker", "broker owner", "team lead", "team leader", "director of training", "sales manager", "office manager"]
+      },
+      "sequence": [
+        {"step": 1, "delay_business_days": 0, "template": "rsa_1"},
+        {"step": 2, "delay_business_days": 4, "template": "rsa_2"},
+        {"step": 3, "delay_business_days": 5, "template": "rsa_3"}
+      ],
+      "utm_campaign": "rsa-brokers"
+    },
+    "piai": {
+      "name": "PI Practice Engine™ AI",
+      "price": "Proposed $249/month",
+      "priority": 5,
+      "enabled": false,
+      "disabled_reason": "Awaiting product go/no-go and live Stripe approval",
+      "outreach_mode": "opted_in_only",
+      "sales_url": "TODO_SET_SALES_URL_PIAI",
+      "requires_site_findings": false,
+      "match": {"industries": ["chiropract"], "titles": ["owner", "chiropractor", "clinic director"]},
+      "sequence": [
+        {"step": 1, "delay_business_days": 0, "template": "piai_1"},
+        {"step": 2, "delay_business_days": 5, "template": "piai_2"}
+      ],
+      "utm_campaign": "piai-eval"
+    },
+    "promo": {
+      "name": "Promotional products",
+      "price": "Set by catalog",
+      "priority": 6,
+      "enabled": false,
+      "disabled_reason": "Needs a product catalog and order process before outreach",
+      "outreach_mode": "opted_in_only",
+      "sales_url": "TODO_SET_SALES_URL_PROMO",
+      "requires_site_findings": false,
+      "match": {"industries": ["education", "religious institutions", "church", "nonprofit"], "titles": ["owner", "office manager", "events", "marketing"]},
+      "sequence": [
+        {"step": 1, "delay_business_days": 0, "template": "promo_1"}
+      ],
+      "utm_campaign": "promo-existing"
+    }
+  }
+}

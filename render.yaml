@@ -1,0 +1,26 @@
+# Render Blueprint for the webhook receiver. Free plan: sleeps after 15 minutes idle
+# and wakes on the next request; Stripe and Payhip retry deliveries, so nothing is lost.
+services:
+  - type: web
+    name: gci-acquisition-receiver
+    runtime: python
+    plan: free
+    buildCommand: "python -m compileall -q gci_engine server"
+    startCommand: "python server/app.py"
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: GCI_SIGNING_SECRET
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: PAYHIP_API_KEY
+        sync: false
+      - key: SYSTEME_WEBHOOK_TOKEN
+        sync: false
+      - key: GITHUB_DATA_TOKEN
+        sync: false
+      - key: GCI_DATA_REPO
+        sync: false
